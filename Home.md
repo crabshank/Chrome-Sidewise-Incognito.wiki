@@ -1,0 +1,3 @@
+Fixes the error that broke compatibility because of the addition of pendingUrl to Chrome, works with incognito tabs (should you enable it to), logs less, clears old backups tabs, and makes you confirm when you press the close button on an incognito row in the sidebar (as of 15/08/2021).
+
+Put all these files into one folder, enable Developer Mode in Chrome, click 'Load Unpacked' and navigate to the folder, click on 'Details' then enable 'Allow in incognito'.
