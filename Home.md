@@ -2,10 +2,10 @@ Fixes the error that broke compatibility because of the addition of pendingUrl t
 
 With tab(s) selected and the sidebar window in focus, pressing:
 
-Delete -> Closes tab(s)
+* Delete -> Closes tab(s)
 
-Shift + End -> Hibernates tab(s)
+* Shift + End -> Hibernates tab(s)
 
-End -> Discards tab(s)
+* End -> Discards tab(s)
 
 Put all these files into one folder, enable Developer Mode in Chrome, click 'Load Unpacked' and navigate to the folder, click on 'Details' then enable 'Allow in incognito'.
