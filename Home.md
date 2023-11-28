@@ -8,4 +8,6 @@ With tab(s) selected and the sidebar window in focus, pressing:
 
 * End -> Discards tab(s)
 
+The URLs of tabs closed in the sidebar are logged in the sidebar's console.
+
 Put all these files into one folder, enable Developer Mode in Chrome, click 'Load Unpacked' and navigate to the folder, click on 'Details' then enable 'Allow in incognito'.
